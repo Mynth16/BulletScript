@@ -35,17 +35,28 @@ $treatments = "bulletscript","json","csharp"
 function Stop-Run([string]$msg) { Write-Host "`nSTOPPED: $msg" -ForegroundColor Red; exit 1 }
 
 $commit = (& git -C $repo rev-parse HEAD).Trim()
-$dirty = (& git -C $repo status --porcelain -- bullet-script-demo/benchmark corpus/tools corpus/capacity).Count -gt 0
+$dirty = (& git -C $repo status --porcelain -- bullet-script-demo/benchmark corpus/tools corpus/capacity ':(exclude)*/bin/*' ':(exclude)*/obj/*' ':(exclude)*.uid').Count -gt 0
 if ($dirty) { Write-Host "WARNING: uncommitted changes in harness files; the commit hash does not identify this build." -ForegroundColor Yellow }
+
+# Runs Godot with output redirected to a log and a timeout (a bare `& godot` call stalled after export in testing).
+function Invoke-Godot([string[]]$GodotArgs, [string]$LogName, [int]$TimeoutSec = 600) {
+    New-Item -ItemType Directory -Force $buildDir | Out-Null
+    $log = Join-Path $buildDir $LogName
+    $proc = Start-Process -FilePath $Godot -ArgumentList ($GodotArgs | ForEach-Object { if ($_ -match "\s") { "`"$_`"" } else { $_ } }) -PassThru -NoNewWindow -RedirectStandardOutput $log -RedirectStandardError "$log.err"
+    $null = $proc.Handle   # keeps the handle so ExitCode is readable after exit
+    if (-not $proc.WaitForExit($TimeoutSec * 1000)) { $proc.Kill(); Stop-Run "godot $($GodotArgs -join ' ') timed out after ${TimeoutSec}s (log: $log)" }
+    $proc.WaitForExit()
+    return $proc.ExitCode
+}
 
 # ---- build the export once ----
 if (-not $SkipExport) {
     Write-Host "Exporting release build to $buildDir"
     New-Item -ItemType Directory -Force $buildDir | Out-Null
-    & $Godot --headless --path $project --build-solutions --quit
-    if ($LASTEXITCODE -ne 0) { Stop-Run "godot --build-solutions failed ($LASTEXITCODE)" }
-    & $Godot --headless --path $project --export-release "Windows Benchmark" $exe
-    if ($LASTEXITCODE -ne 0 -or -not (Test-Path $exe)) { Stop-Run "export failed. Are the 4.7.2 Mono export templates installed? (exit $LASTEXITCODE)" }
+    $code = Invoke-Godot @("--headless","--path",$project,"--build-solutions","--quit") "build_solutions.log"
+    if ($code -ne 0) { Stop-Run "godot --build-solutions failed ($code); see $buildDir\build_solutions.log" }
+    $code = Invoke-Godot @("--headless","--path",$project,"--export-release","Windows Benchmark",$exe) "export.log"
+    if ($code -ne 0 -or -not (Test-Path $exe)) { Stop-Run "export failed (exit $code). Are the 4.7.2 Mono export templates installed? See $buildDir\export.log" }
 }
 if (-not (Test-Path $exe)) { Stop-Run "no export at $exe (run without -SkipExport)" }
 
@@ -75,7 +86,7 @@ $session = [ordered]@{
     started_local = (Get-Date).ToString("o"); git_commit = $commit; harness_files_dirty = $dirty; seed = $Seed; mode = $Mode
     cpu = $cpu.Name; cores = $cpu.NumberOfCores; logical_processors = $cpu.NumberOfLogicalProcessors
     ram_gb = [math]::Round($os.TotalVisibleMemorySize / 1MB, 1); gpu = $gpu; os = "$($os.Caption) $($os.Version)"
-    godot_version = (& $Godot --version | Select-Object -First 1); dotnet_sdks = ((& $Dotnet --list-sdks) -join "; ")
+    godot_version = ((Get-Item $Godot).VersionInfo.ProductVersion); dotnet_sdks = ((& $Dotnet --list-sdks) -join "; ")
     on_battery = [bool](Get-CimInstance Win32_Battery -ErrorAction SilentlyContinue | Where-Object { $_.BatteryStatus -eq 1 })
 }
 $session | ConvertTo-Json | Set-Content -Encoding utf8 (Join-Path $Out "session_$(Get-Date -Format yyyyMMdd_HHmmss).json")
