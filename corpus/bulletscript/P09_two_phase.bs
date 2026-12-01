@@ -1,0 +1,16 @@
+VAR gap = 1s;
+
+BULLET orb { speed: 2; size: 8; lifetime: 5s; sprite: "orb_small"; }
+
+SPAWN_POINT center { x: 0; y: 0; }
+
+SPAWN_PATTERN two_phase {
+	PHASE ring_burst {
+		SPAWN orb AT center { count: 24; spread: 360deg; };
+	}
+	PHASE spiral AFTER gap {
+		LOOP i IN 0 TO 23 {
+			SPAWN orb AT center { angle: i * 15deg; delay: i * 40ms; };
+		}
+	}
+}

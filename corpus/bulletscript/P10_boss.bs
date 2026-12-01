@@ -1,0 +1,25 @@
+VAR base_speed = 2;
+VAR gap = 0.5s;
+
+BULLET orb      { speed: base_speed;       size: 8; lifetime: 4s; sprite: "orb_small"; }
+BULLET fast_orb { speed: base_speed * 1.5; size: 6; lifetime: 3s; sprite: "orb_small"; }
+
+SPAWN_POINT center { x: 0; y: 0; }
+SPAWN_POINT left   { x: -50; y: 0; }
+
+SPAWN_PATTERN boss {
+	PHASE opening {
+		SPAWN orb AT left { angle: 60deg; count: 5; spread: 60deg; };
+	}
+	PHASE ring_burst AFTER gap {
+		SPAWN orb AT center { count: 24; spread: 360deg; };
+	}
+	PHASE sweep AFTER gap * 2 {
+		LOOP i IN 0 TO 7 {
+			SPAWN fast_orb AT center { angle: i * 45deg; delay: i * 100ms; };
+		}
+		LOOP w IN 0 TO 3 {
+			SPAWN orb AT center { count: 8 + w * 4; spread: 360deg; angle: w * 9deg; delay: 1s + w * 250ms; };
+		}
+	}
+}

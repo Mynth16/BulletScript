@@ -1,0 +1,14 @@
+BULLET orb { speed: 2; size: 8; lifetime: 5s; sprite: "orb_small"; }
+
+SPAWN_POINT center { x: 0; y: 0; }
+
+SPAWN_PATTERN pulses {
+	LOOP n IN 0 TO 4 {
+		SPAWN orb AT center {
+			count: 16;
+			spread: 360deg;
+			angle: (n % 2) * 11.25deg;
+			delay: n * 800ms;
+		};
+	}
+}
