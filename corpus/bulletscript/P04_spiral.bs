@@ -1,9 +1,0 @@
-BULLET orb { speed: 2; size: 8; lifetime: 5s; sprite: "orb_small"; }
-
-SPAWN_POINT center { x: 0; y: 0; }
-
-SPAWN_PATTERN spiral {
-	LOOP i IN 0 TO 47 {
-		SPAWN orb AT center { angle: i * 7.5deg; delay: i * 50ms; };
-	}
-}
