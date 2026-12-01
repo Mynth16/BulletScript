@@ -24,6 +24,17 @@ foreach (var id in Treatments.PatternIds)
     if (!ok) failures++;
     Console.WriteLine($"  {id,-16} {bs.Events.Length,4}   json:{(d1 == "" ? "ok" : d1)}   csharp:{(d2 == "" ? "ok" : d2)}   counts:{(cnt == "" ? "ok" : cnt)}");
 }
+Console.WriteLine("Capacity pattern (in-memory bs / json / C#)");
+foreach (int n in new[] { 10, 37 })
+{
+    var bs = BsSource.FromSource(CapSources.WithN(File.ReadAllText(Path.Combine(root, "capacity", "cap.bs")), n), "cap", "cap");
+    var js = JsonSource.Parse(CapSources.JsonText(n), "cap", "cap");
+    var b = new Corpus.PatternBuilder(); CapSources.Build(b, n);
+    var cs = CsSource.FromBuilder("cap", b, System.Diagnostics.Stopwatch.GetTimestamp());
+    string d1 = Compare(bs, js), d2 = Compare(bs, cs);
+    if (d1 != "" || d2 != "" || bs.Events.Length != n * CapSources.Fires) failures++;
+    Console.WriteLine($"  n={n,-4} {bs.Events.Length,6}   json:{(d1 == "" ? "ok" : d1)}   csharp:{(d2 == "" ? "ok" : d2)}");
+}
 Console.WriteLine(failures == 0 ? "ALL 30 SCHEDULES MATCH" : $"{failures} FAILURE(S)");
 return failures == 0 ? 0 : 1;
 

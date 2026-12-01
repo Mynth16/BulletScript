@@ -63,10 +63,16 @@ public static class BsSource
     public static Schedule Load(string corpusRoot, string patternId)
     {
         string src = File.ReadAllText(Path.Combine(corpusRoot, "bulletscript", patternId + ".bs"));
+        return FromSource(src, patternId, Sources.InnerName(patternId));
+    }
+
+    // src is already in memory; only compile + conversion is timed.
+    public static Schedule FromSource(string src, string patternId, string inner)
+    {
         long t0 = Stopwatch.GetTimestamp();
         var prog = BulletScriptCompiler.CompileSource(src, 60.0);
-        if (!prog.Patterns.TryGetValue(Sources.InnerName(patternId), out var list))
-            throw new InvalidDataException($"pattern '{Sources.InnerName(patternId)}' not found in {patternId}.bs");
+        if (!prog.Patterns.TryGetValue(inner, out var list))
+            throw new InvalidDataException($"pattern '{inner}' not found in {patternId}.bs");
 
         var poolIndex = new Dictionary<int, int>();
         var bullets = new BulletType[prog.Bullets.Count];
@@ -103,6 +109,12 @@ public static class JsonSource
     public static Schedule Load(string corpusRoot, string patternId)
     {
         string text = File.ReadAllText(Path.Combine(corpusRoot, "json", patternId + ".json"));
+        return Parse(text, patternId, Sources.InnerName(patternId));
+    }
+
+    // text is already in memory; only parse + id resolution + conversion is timed.
+    public static Schedule Parse(string text, string patternId, string inner)
+    {
         long t0 = Stopwatch.GetTimestamp();
         using var doc = JsonDocument.Parse(text);
         var r = doc.RootElement;
@@ -137,7 +149,6 @@ public static class JsonSource
             ptNames[i] = ptEls[i].GetProperty("name").GetString()!;
         }
 
-        string inner = Sources.InnerName(patternId);
         if (!r.GetProperty("patterns").TryGetProperty(inner, out var evArr))
             throw new InvalidDataException($"pattern '{inner}' not found in {patternId}.json");
 

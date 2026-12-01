@@ -1,0 +1,11 @@
+VAR n = 10;
+
+BULLET orb { speed: 2; size: 3; lifetime: 5s; sprite: "orb_small"; }
+
+SPAWN_POINT center { x: 0; y: 0; }
+
+SPAWN_PATTERN cap {
+	LOOP k IN 0 TO 129 {
+		SPAWN orb AT center { count: n; spread: 360deg; delay: k * 100ms; };
+	}
+}
