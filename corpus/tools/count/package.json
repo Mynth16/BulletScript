@@ -1,0 +1,1 @@
+{ "name": "corpus-count", "private": true, "dependencies": { "gpt-tokenizer": "^2.8.0" } }
