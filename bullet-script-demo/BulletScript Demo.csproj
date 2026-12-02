@@ -7,5 +7,7 @@
   </PropertyGroup>
    <ItemGroup>
      <ProjectReference Include="..\BulletScript.Compiler\BulletScript.Compiler.csproj" />
+     <!-- Benchmark harness: the C# treatment compiles the corpus patterns directly. -->
+     <Compile Include="..\corpus\csharp\*.cs" Link="benchmark\corpus\%(Filename)%(Extension)" />
    </ItemGroup>
 </Project>
