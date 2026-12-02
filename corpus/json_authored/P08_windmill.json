@@ -1,0 +1,1176 @@
+{
+  "bullets": [
+    {
+      "id": 0,
+      "name": "orb",
+      "speed": 3,
+      "size": 8,
+      "sprite": "orb_small",
+      "lifetimeMs": 4000
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": 0,
+      "name": "center",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "patterns": {
+    "windmill": [
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 0,
+        "angleDegrees": 0,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 50,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 100,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 150,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 200,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 250,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 300,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 350,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 400,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 450,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 500,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 550,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 600,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 650,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 700,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 750,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 800,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 850,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 900,
+        "angleDegrees": 180,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 950,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1000,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1050,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1100,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1150,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1200,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1250,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1300,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1350,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1400,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1450,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1500,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1550,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1600,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1650,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1700,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1750,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1800,
+        "angleDegrees": 0,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1850,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1900,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1950,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2000,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2050,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2100,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2150,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2200,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2250,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2300,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2350,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2400,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2450,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2500,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2550,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2600,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2650,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2700,
+        "angleDegrees": 180,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2750,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2800,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2850,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2900,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2950,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3000,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3050,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3100,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3150,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3200,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3250,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3300,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3350,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3400,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3450,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3500,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3550,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3600,
+        "angleDegrees": 0,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3650,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3700,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3750,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3800,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3850,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3900,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3950,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4000,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4050,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4100,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4150,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4200,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4250,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4300,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4350,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4400,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4450,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4500,
+        "angleDegrees": 180,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4550,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4600,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4650,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4700,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4750,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4800,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4850,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4900,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 4950,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5000,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5050,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5100,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5150,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5200,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5250,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5300,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5350,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5400,
+        "angleDegrees": 0,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5450,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5500,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5550,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5600,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5650,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5700,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5750,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5800,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5850,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5900,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 5950,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6000,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6050,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6100,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6150,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6200,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6250,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6300,
+        "angleDegrees": 180,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6350,
+        "angleDegrees": 170,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6400,
+        "angleDegrees": 160,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6450,
+        "angleDegrees": 150,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6500,
+        "angleDegrees": 140,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6550,
+        "angleDegrees": 130,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6600,
+        "angleDegrees": 120,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6650,
+        "angleDegrees": 110,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6700,
+        "angleDegrees": 100,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6750,
+        "angleDegrees": 90,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6800,
+        "angleDegrees": 80,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6850,
+        "angleDegrees": 70,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6900,
+        "angleDegrees": 60,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 6950,
+        "angleDegrees": 50,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 7000,
+        "angleDegrees": 40,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 7050,
+        "angleDegrees": 30,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 7100,
+        "angleDegrees": 20,
+        "count": 4,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 7150,
+        "angleDegrees": 10,
+        "count": 4,
+        "spreadDegrees": 360
+      }
+    ]
+  }
+}

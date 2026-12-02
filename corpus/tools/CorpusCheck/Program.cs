@@ -111,6 +111,14 @@ if (mode == "gen-json")
     return 0;
 }
 
+if (mode == "gen-json-authored") { Authored.Generate(root, ids); return 0; }
+if (mode == "bs-ast")
+{
+    foreach (var id in ids)
+        Console.WriteLine($"{id},bulletscript,{Authored.BsAstNodes(File.ReadAllText(Path.Combine(root, "bulletscript", id + ".bs")))}");
+    return 0;
+}
+
 if (mode == "dump")
 {
     Directory.CreateDirectory(Path.Combine(root, "events"));
@@ -131,9 +139,10 @@ foreach (var id in ids)
     var bs = FromBs(id);
     string d1 = Compare(bs, FromJson(id));
     string d2 = Compare(bs, FromCs(id));
-    bool ok = d1 == "" && d2 == "";
+    string d3 = File.Exists(Path.Combine(root, "json_authored", id + ".json")) ? Compare(bs, Authored.Read(root, id)) : "";
+    bool ok = d1 == "" && d2 == "" && d3 == "";
     if (!ok) failures++;
-    Console.WriteLine($"  {id,-16} {bs.Rows.Count,4} bullets   json:{(d1 == "" ? "ok" : d1)}   csharp:{(d2 == "" ? "ok" : d2)}");
+    Console.WriteLine($"  {id,-16} {bs.Rows.Count,4} bullets   json:{(d1 == "" ? "ok" : d1)}   csharp:{(d2 == "" ? "ok" : d2)}   json_authored:{(d3 == "" ? "ok" : d3)}");
 }
 
 Console.WriteLine("Determinism (10 compiles each, SHA-256 of the output)");

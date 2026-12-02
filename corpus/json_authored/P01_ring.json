@@ -1,0 +1,32 @@
+{
+  "bullets": [
+    {
+      "id": 0,
+      "name": "orb",
+      "speed": 2,
+      "size": 8,
+      "sprite": "orb_small",
+      "lifetimeMs": 5000
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": 0,
+      "name": "center",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "patterns": {
+    "ring": [
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 0,
+        "angleDegrees": 0,
+        "count": 24,
+        "spreadDegrees": 360
+      }
+    ]
+  }
+}

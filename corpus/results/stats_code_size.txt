@@ -1,0 +1,30 @@
+self-check: exact Wilcoxon agrees with SciPy on 75 non-degenerate cases
+
+=== H3, loc (10 patterns as blocks) ===
+  bulletscript  total     122   median 12 (IQR 7 to 16), mean 12.2, SD 6.4, min 5, max 22
+  json          total    2284   median 99 (IQR 61 to 219.5), mean 228.4, SD 345.8, min 32, max 1176
+  csharp        total      82   median 7 (IQR 5 to 8.75), mean 8.2, SD 5.0, min 4, max 21
+  median ratio  BS/JSON 0.12   BS/C# 1.71
+  Friedman chi2(2) = 16.67, p = 0.0002404, Kendall W = 0.83
+  comparison             n(nonzero)     W+     W-  p (exact)  p (Holm)  r (rank-biserial)
+  BulletScript vs C#              9     41      4     0.0312    0.0312               0.82
+  BulletScript vs JSON           10      0     55     0.0020    0.0059              -1.00
+  JSON vs C#                     10     55      0     0.0020    0.0059               1.00
+  first notation shorter / tied / longer: BulletScript vs C#: 2/1/7; BulletScript vs JSON: 10/0/0; JSON vs C#: 0/0/10
+
+=== H3, tokens (10 patterns as blocks) ===
+  bulletscript  total     928   median 74 (IQR 64 to 105), mean 92.8, SD 46.6, min 51, max 201
+  json          total    7150   median 298.5 (IQR 183.5 to 697.5), mean 715.0, SD 1123.0, min 87, max 3805
+  csharp        total    1137   median 89.5 (IQR 80.25 to 120.25), mean 113.7, SD 59.6, min 63, max 261
+  median ratio  BS/JSON 0.25   BS/C# 0.83
+  Friedman chi2(2) = 19.54, p = 5.718e-05, Kendall W = 0.98
+  comparison             n(nonzero)     W+     W-  p (exact)  p (Holm)  r (rank-biserial)
+  BulletScript vs C#              9      0     45     0.0039    0.0059              -1.00
+  BulletScript vs JSON           10      0     55     0.0020    0.0059              -1.00
+  JSON vs C#                     10     55      0     0.0020    0.0059               1.00
+  first notation shorter / tied / longer: BulletScript vs C#: 9/1/0; BulletScript vs JSON: 10/0/0; JSON vs C#: 0/0/10
+
+=== H3, ast_nodes (10 patterns as blocks) ===
+  incomplete: a treatment has no value for this metric yet (run tools/AstCount for C#). Skipped.
+
+(Friedman significance is required before post-hoc results count, Section 3.6.4. Holm over 3 comparisons.)

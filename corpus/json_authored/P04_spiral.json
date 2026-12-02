@@ -1,0 +1,312 @@
+{
+  "bullets": [
+    {
+      "id": 0,
+      "name": "orb",
+      "speed": 2,
+      "size": 8,
+      "sprite": "orb_small",
+      "lifetimeMs": 5000
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": 0,
+      "name": "center",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "patterns": {
+    "spiral": [
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 0,
+        "angleDegrees": 0
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 50,
+        "angleDegrees": 7.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 100,
+        "angleDegrees": 15
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 150,
+        "angleDegrees": 22.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 200,
+        "angleDegrees": 30
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 250,
+        "angleDegrees": 37.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 300,
+        "angleDegrees": 45
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 350,
+        "angleDegrees": 52.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 400,
+        "angleDegrees": 60
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 450,
+        "angleDegrees": 67.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 500,
+        "angleDegrees": 75
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 550,
+        "angleDegrees": 82.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 600,
+        "angleDegrees": 90
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 650,
+        "angleDegrees": 97.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 700,
+        "angleDegrees": 105
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 750,
+        "angleDegrees": 112.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 800,
+        "angleDegrees": 120
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 850,
+        "angleDegrees": 127.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 900,
+        "angleDegrees": 135
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 950,
+        "angleDegrees": 142.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1000,
+        "angleDegrees": 150
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1050,
+        "angleDegrees": 157.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1100,
+        "angleDegrees": 165
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1150,
+        "angleDegrees": 172.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1200,
+        "angleDegrees": 180
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1250,
+        "angleDegrees": 187.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1300,
+        "angleDegrees": 195
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1350,
+        "angleDegrees": 202.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1400,
+        "angleDegrees": 210
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1450,
+        "angleDegrees": 217.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1500,
+        "angleDegrees": 225
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1550,
+        "angleDegrees": 232.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1600,
+        "angleDegrees": 240
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1650,
+        "angleDegrees": 247.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1700,
+        "angleDegrees": 255
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1750,
+        "angleDegrees": 262.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1800,
+        "angleDegrees": 270
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1850,
+        "angleDegrees": 277.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1900,
+        "angleDegrees": 285
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1950,
+        "angleDegrees": 292.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2000,
+        "angleDegrees": 300
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2050,
+        "angleDegrees": 307.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2100,
+        "angleDegrees": 315
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2150,
+        "angleDegrees": 322.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2200,
+        "angleDegrees": 330
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2250,
+        "angleDegrees": 337.5
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2300,
+        "angleDegrees": 345
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2350,
+        "angleDegrees": 352.5
+      }
+    ]
+  }
+}

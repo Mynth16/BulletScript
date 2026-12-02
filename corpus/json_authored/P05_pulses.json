@@ -1,0 +1,64 @@
+{
+  "bullets": [
+    {
+      "id": 0,
+      "name": "orb",
+      "speed": 2,
+      "size": 8,
+      "sprite": "orb_small",
+      "lifetimeMs": 5000
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": 0,
+      "name": "center",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "patterns": {
+    "pulses": [
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 0,
+        "angleDegrees": 0,
+        "count": 16,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 800,
+        "angleDegrees": 11.25,
+        "count": 16,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 1600,
+        "angleDegrees": 0,
+        "count": 16,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 2400,
+        "angleDegrees": 11.25,
+        "count": 16,
+        "spreadDegrees": 360
+      },
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 3200,
+        "angleDegrees": 0,
+        "count": 16,
+        "spreadDegrees": 360
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "bullets": [
+    {
+      "id": 0,
+      "name": "orb",
+      "speed": 2.5,
+      "size": 8,
+      "sprite": "orb_small",
+      "lifetimeMs": 5000
+    }
+  ],
+  "spawnPoints": [
+    {
+      "id": 0,
+      "name": "left",
+      "x": -50,
+      "y": 0
+    }
+  ],
+  "patterns": {
+    "fan": [
+      {
+        "bulletId": 0,
+        "spawnPointId": 0,
+        "delayMs": 0,
+        "angleDegrees": 45,
+        "count": 7,
+        "spreadDegrees": 90
+      }
+    ]
+  }
+}

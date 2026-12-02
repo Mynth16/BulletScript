@@ -8,7 +8,7 @@
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="Program.cs" />
+    <Compile Include="Program.cs;Authored.cs" />
     <Compile Include="../../csharp/*.cs" />
     <ProjectReference Include="../../../BulletScript.Compiler/BulletScript.Compiler.csproj" />
   </ItemGroup>
