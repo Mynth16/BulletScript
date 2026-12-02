@@ -1,0 +1,2 @@
+pattern,treatment,run,load_ms,events_expected,events_fired,dropped,median_total_us,p95_total_us,max_total_us,total_alloc_bytes,peak_active_bullets,valid
+P04_spiral,json,1,25.79,48,48,0,10.1,75.9,516.2,0,48,true

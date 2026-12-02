@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BulletScript.Compiler")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c19af5af4c5212ba857823c2132ff2bdee1466b9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d2c690158509148f5f7ce5a127c2c30de531fd1")]
 [assembly: System.Reflection.AssemblyProductAttribute("BulletScript.Compiler")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BulletScript.Compiler")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,16 @@
+﻿{
+    "started_local":  "2026-12-02T10:15:14.9769859+08:00",
+    "git_commit":  "8d2c690158509148f5f7ce5a127c2c30de531fd1",
+    "harness_files_dirty":  false,
+    "seed":  20261201,
+    "mode":  "bench",
+    "cpu":  "AMD Ryzen 5 7520U with Radeon Graphics         ",
+    "cores":  4,
+    "logical_processors":  8,
+    "ram_gb":  7.2,
+    "gpu":  "AMD Radeon(TM) Graphics",
+    "os":  "Microsoft Windows 11 Home Single Language 10.0.26300",
+    "godot_version":  "4.7.2.stable.mono.official",
+    "dotnet_sdks":  "8.0.428 [C:\\Program Files\\dotnet\\sdk]; 10.0.401 [C:\\Program Files\\dotnet\\sdk]",
+    "on_battery":  false
+}
