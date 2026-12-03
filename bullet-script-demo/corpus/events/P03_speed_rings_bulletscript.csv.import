@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dl31ttqoc72w1"
+
+[deps]
+
+files=["res://corpus/events/P03_speed_rings_bulletscript.spawn.translation", "res://corpus/events/P03_speed_rings_bulletscript.bullet.translation", "res://corpus/events/P03_speed_rings_bulletscript.angle.translation", "res://corpus/events/P03_speed_rings_bulletscript.speed.translation"]
+
+source_file="res://corpus/events/P03_speed_rings_bulletscript.csv"
+dest_files=["res://corpus/events/P03_speed_rings_bulletscript.spawn.translation", "res://corpus/events/P03_speed_rings_bulletscript.bullet.translation", "res://corpus/events/P03_speed_rings_bulletscript.angle.translation", "res://corpus/events/P03_speed_rings_bulletscript.speed.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://ccd563mrjxkkp"
+
+[deps]
+
+files=["res://corpus/events/P02_fan_csharp.spawn.translation", "res://corpus/events/P02_fan_csharp.bullet.translation", "res://corpus/events/P02_fan_csharp.angle.translation", "res://corpus/events/P02_fan_csharp.speed.translation"]
+
+source_file="res://corpus/events/P02_fan_csharp.csv"
+dest_files=["res://corpus/events/P02_fan_csharp.spawn.translation", "res://corpus/events/P02_fan_csharp.bullet.translation", "res://corpus/events/P02_fan_csharp.angle.translation", "res://corpus/events/P02_fan_csharp.speed.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

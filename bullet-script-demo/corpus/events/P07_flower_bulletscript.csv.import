@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dos2u82q4j3pn"
+
+[deps]
+
+files=["res://corpus/events/P07_flower_bulletscript.spawn.translation", "res://corpus/events/P07_flower_bulletscript.bullet.translation", "res://corpus/events/P07_flower_bulletscript.angle.translation", "res://corpus/events/P07_flower_bulletscript.speed.translation"]
+
+source_file="res://corpus/events/P07_flower_bulletscript.csv"
+dest_files=["res://corpus/events/P07_flower_bulletscript.spawn.translation", "res://corpus/events/P07_flower_bulletscript.bullet.translation", "res://corpus/events/P07_flower_bulletscript.angle.translation", "res://corpus/events/P07_flower_bulletscript.speed.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

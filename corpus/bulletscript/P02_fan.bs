@@ -1,0 +1,7 @@
+BULLET orb { speed: 2.5; size: 8; lifetime: 5s; sprite: "orb_small"; }
+
+SPAWN_POINT left { x: -50; y: 0; }
+
+SPAWN_PATTERN fan {
+	SPAWN orb AT left { count: 7; spread: 90deg; angle: 45deg; };
+}

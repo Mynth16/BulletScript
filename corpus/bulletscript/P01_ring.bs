@@ -1,0 +1,7 @@
+BULLET orb { speed: 2; size: 8; lifetime: 5s; sprite: "orb_small"; }
+
+SPAWN_POINT center { x: 0; y: 0; }
+
+SPAWN_PATTERN ring {
+	SPAWN orb AT center { count: 24; spread: 360deg; };
+}

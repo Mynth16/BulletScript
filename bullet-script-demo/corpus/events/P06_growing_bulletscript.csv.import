@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://g7v2tjfcp62i"
+
+[deps]
+
+files=["res://corpus/events/P06_growing_bulletscript.spawn.translation", "res://corpus/events/P06_growing_bulletscript.bullet.translation", "res://corpus/events/P06_growing_bulletscript.angle.translation", "res://corpus/events/P06_growing_bulletscript.speed.translation"]
+
+source_file="res://corpus/events/P06_growing_bulletscript.csv"
+dest_files=["res://corpus/events/P06_growing_bulletscript.spawn.translation", "res://corpus/events/P06_growing_bulletscript.bullet.translation", "res://corpus/events/P06_growing_bulletscript.angle.translation", "res://corpus/events/P06_growing_bulletscript.speed.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,36 @@
+{
+  "bullets": [
+    { "id": 0, "name": "orb", "speed": 2, "size": 8, "sprite": "orb_small", "lifetimeMs": 5000 }
+  ],
+  "spawnPoints": [
+    { "id": 0, "name": "center", "x": 0, "y": 0 }
+  ],
+  "patterns": {
+    "ring": [
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 0, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 15, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 30, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 45, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 60, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 75, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 90, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 105, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 120, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 135, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 150, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 165, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 180, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 195, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 210, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 225, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 240, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 255, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 270, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 285, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 300, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 315, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 330, "delayMs": 0 },
+      { "bulletId": 0, "spawnPointId": 0, "angleDegrees": 345, "delayMs": 0 }
+    ]
+  }
+}
